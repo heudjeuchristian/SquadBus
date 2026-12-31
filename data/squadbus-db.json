@@ -1,0 +1,2807 @@
+{
+  "schemaVersion": 2,
+  "routes": [
+    {
+      "id": "sf-napa",
+      "origin": "San Francisco",
+      "destination": "Napa Valley",
+      "title": "SF to Napa Valley",
+      "subtitle": "Vineyard loop express with direct tasting-room drop-off in Yountville and downtown Napa.",
+      "region": "Wine Country",
+      "durationMinutes": 110,
+      "distanceMiles": 52,
+      "baseFareUsd": 44,
+      "layoutId": "minibus-18",
+      "imageUrl": "/src/assets/images/route_napa_valley_1798697079949.jpg",
+      "fallbackArt": "vineyard",
+      "highlights": [
+        "Direct to Oxbow Market",
+        "Cooler space included",
+        "Zero parking stress"
+      ],
+      "pickupStops": [
+        {
+          "id": "sf-ferry",
+          "name": "Ferry Building",
+          "address": "1 Ferry Building, Embarcadero, San Francisco",
+          "minutesOffset": 0,
+          "notes": "Curbside bay 2"
+        },
+        {
+          "id": "sf-marina",
+          "name": "Marina District",
+          "address": "Chestnut St & Fillmore St, San Francisco",
+          "minutesOffset": 20,
+          "notes": "Wait beside Safeway corner"
+        },
+        {
+          "id": "sausalito",
+          "name": "Sausalito Vista",
+          "address": "Bridgeway & Princess St, Sausalito",
+          "minutesOffset": 38,
+          "notes": "Quick 5-min pickup"
+        }
+      ],
+      "departures": [
+        {
+          "id": "napa-0830",
+          "time": "08:30",
+          "label": "8:30 AM Morning Pour",
+          "busNumber": "SB-104",
+          "baseFareAdjustment": 0
+        },
+        {
+          "id": "napa-1030",
+          "time": "10:30",
+          "label": "10:30 AM Late Morning",
+          "busNumber": "SB-108",
+          "baseFareAdjustment": 4
+        },
+        {
+          "id": "napa-1330",
+          "time": "13:30",
+          "label": "1:30 PM Afternoon",
+          "busNumber": "SB-112",
+          "baseFareAdjustment": -4
+        }
+      ]
+    },
+    {
+      "id": "sf-monterey",
+      "origin": "San Francisco",
+      "destination": "Monterey & Carmel",
+      "title": "SF to Monterey Bay",
+      "subtitle": "Scenic coastal coach following Highway 1 past Half Moon Bay to Cannery Row and Carmel.",
+      "region": "Central Coast",
+      "durationMinutes": 155,
+      "distanceMiles": 118,
+      "baseFareUsd": 48,
+      "layoutId": "coach-32",
+      "imageUrl": "/src/assets/images/route_monterey_bay_1798697081512.jpg",
+      "fallbackArt": "coastal",
+      "highlights": [
+        "Ocean-side seating",
+        "Rear restroom onboard",
+        "Cannery Row drop-off"
+      ],
+      "pickupStops": [
+        {
+          "id": "sf-caltrain",
+          "name": "4th & King Station",
+          "address": "700 4th St, SoMa, San Francisco",
+          "minutesOffset": 0,
+          "notes": "South curb shuttle lane"
+        },
+        {
+          "id": "sf-mission",
+          "name": "Mission Dolores",
+          "address": "18th St & Guerrero St, San Francisco",
+          "minutesOffset": 15,
+          "notes": "Park corner pickup"
+        },
+        {
+          "id": "palo-alto",
+          "name": "Palo Alto Transit",
+          "address": "95 University Ave, Palo Alto",
+          "minutesOffset": 50,
+          "notes": "Bay B outside Caltrain"
+        }
+      ],
+      "departures": [
+        {
+          "id": "mry-0800",
+          "time": "08:00",
+          "label": "8:00 AM Coastal Express",
+          "busNumber": "SB-201",
+          "baseFareAdjustment": 0
+        },
+        {
+          "id": "mry-1100",
+          "time": "11:00",
+          "label": "11:00 AM Midday",
+          "busNumber": "SB-205",
+          "baseFareAdjustment": 0
+        },
+        {
+          "id": "mry-1530",
+          "time": "15:30",
+          "label": "3:30 PM Sunset Coach",
+          "busNumber": "SB-209",
+          "baseFareAdjustment": -3
+        }
+      ]
+    },
+    {
+      "id": "sf-tahoe",
+      "origin": "San Francisco",
+      "destination": "Lake Tahoe",
+      "title": "SF to Lake Tahoe",
+      "subtitle": "Our flagship mountain run to Truckee and Palisades with heated ski and snowboard bays.",
+      "region": "Sierra Nevada",
+      "durationMinutes": 245,
+      "distanceMiles": 196,
+      "baseFareUsd": 68,
+      "layoutId": "luxury-48",
+      "imageUrl": "/src/assets/images/route_lake_tahoe_1798697081286.jpg",
+      "fallbackArt": "mountain",
+      "highlights": [
+        "Dedicated ski & gear bay",
+        "Starlink Wi-Fi",
+        "Galley coffee & water"
+      ],
+      "pickupStops": [
+        {
+          "id": "sf-civic",
+          "name": "Civic Center Plaza",
+          "address": "355 McAllister St, San Francisco",
+          "minutesOffset": 0,
+          "notes": "North plaza loading zone"
+        },
+        {
+          "id": "oak-rockridge",
+          "name": "Oakland Rockridge",
+          "address": "5660 College Ave, Oakland",
+          "minutesOffset": 25,
+          "notes": "Under BART overpass"
+        },
+        {
+          "id": "sac-station",
+          "name": "Sacramento Valley",
+          "address": "401 I St, Sacramento",
+          "minutesOffset": 105,
+          "notes": "10-minute coffee stop"
+        }
+      ],
+      "departures": [
+        {
+          "id": "tah-0630",
+          "time": "06:30",
+          "label": "6:30 AM First Chair",
+          "busNumber": "SB-302",
+          "baseFareAdjustment": 6
+        },
+        {
+          "id": "tah-0900",
+          "time": "09:00",
+          "label": "9:00 AM Alpine Direct",
+          "busNumber": "SB-306",
+          "baseFareAdjustment": 0
+        },
+        {
+          "id": "tah-1400",
+          "time": "14:00",
+          "label": "2:00 PM Cabin Shuttle",
+          "busNumber": "SB-310",
+          "baseFareAdjustment": -6
+        }
+      ]
+    },
+    {
+      "id": "sf-yosemite",
+      "origin": "San Francisco",
+      "destination": "Yosemite Valley",
+      "title": "SF to Yosemite Valley",
+      "subtitle": "Direct entry into the valley floor without park reservation headaches or mountain driving.",
+      "region": "National Parks",
+      "durationMinutes": 260,
+      "distanceMiles": 192,
+      "baseFareUsd": 74,
+      "layoutId": "coach-32",
+      "imageUrl": "/src/assets/images/route_yosemite_valley_1798697081913.jpg",
+      "fallbackArt": "mountain",
+      "highlights": [
+        "Park entry included",
+        "El Capitan view stop",
+        "Backpack storage"
+      ],
+      "pickupStops": [
+        {
+          "id": "sf-union",
+          "name": "Union Square East",
+          "address": "220 Stockton St, San Francisco",
+          "minutesOffset": 0,
+          "notes": "White coach zone"
+        },
+        {
+          "id": "oak-19th",
+          "name": "Oakland Downtown",
+          "address": "1900 Broadway, Oakland",
+          "minutesOffset": 25,
+          "notes": "Corner of 19th & Broadway"
+        },
+        {
+          "id": "merced",
+          "name": "Merced Gateway",
+          "address": "324 W 24th St, Merced",
+          "minutesOffset": 140,
+          "notes": "Rest & stretch break"
+        }
+      ],
+      "departures": [
+        {
+          "id": "yos-0600",
+          "time": "06:00",
+          "label": "6:00 AM Sunrise Hiker",
+          "busNumber": "SB-401",
+          "baseFareAdjustment": 0
+        },
+        {
+          "id": "yos-0930",
+          "time": "09:30",
+          "label": "9:30 AM Valley Express",
+          "busNumber": "SB-405",
+          "baseFareAdjustment": 5
+        }
+      ]
+    },
+    {
+      "id": "la-sb",
+      "origin": "Los Angeles",
+      "destination": "Santa Barbara",
+      "title": "LA to Santa Barbara",
+      "subtitle": "Easy weekend escape along the Pacific Coast Highway with State Street and pier drop-offs.",
+      "region": "Southern Coast",
+      "durationMinutes": 135,
+      "distanceMiles": 96,
+      "baseFareUsd": 42,
+      "layoutId": "luxury-48",
+      "imageUrl": "/src/assets/images/route_santa_barbara_1798697082498.jpg",
+      "fallbackArt": "coastal",
+      "highlights": [
+        "Beach gear racks",
+        "State Street drop-off",
+        "Outlets at every seat"
+      ],
+      "pickupStops": [
+        {
+          "id": "la-union",
+          "name": "LA Union Station",
+          "address": "800 N Alameda St, Los Angeles",
+          "minutesOffset": 0,
+          "notes": "Patsaouras Plaza bay 6"
+        },
+        {
+          "id": "la-westwood",
+          "name": "Westwood Village",
+          "address": "10889 Lindbrook Dr, Los Angeles",
+          "minutesOffset": 30,
+          "notes": "Adjacent to Hammer Museum"
+        },
+        {
+          "id": "ventura",
+          "name": "Ventura Harbor",
+          "address": "1583 Spinnaker Dr, Ventura",
+          "minutesOffset": 85,
+          "notes": "Coastal pickup loop"
+        }
+      ],
+      "departures": [
+        {
+          "id": "sb-0800",
+          "time": "08:00",
+          "label": "8:00 AM Coastliner",
+          "busNumber": "SB-502",
+          "baseFareAdjustment": 0
+        },
+        {
+          "id": "sb-1030",
+          "time": "10:30",
+          "label": "10:30 AM Brunch Run",
+          "busNumber": "SB-506",
+          "baseFareAdjustment": 3
+        },
+        {
+          "id": "sb-1300",
+          "time": "13:00",
+          "label": "1:00 PM Afternoon",
+          "busNumber": "SB-510",
+          "baseFareAdjustment": 0
+        },
+        {
+          "id": "sb-1730",
+          "time": "17:30",
+          "label": "5:30 PM Weekend Express",
+          "busNumber": "SB-514",
+          "baseFareAdjustment": 6
+        }
+      ]
+    },
+    {
+      "id": "la-joshua",
+      "origin": "Los Angeles",
+      "destination": "Joshua Tree",
+      "title": "LA to Palm Springs & Joshua Tree",
+      "subtitle": "Executive minibus heading east for desert architecture, pool weekends, and stargazing.",
+      "region": "High Desert",
+      "durationMinutes": 160,
+      "distanceMiles": 129,
+      "baseFareUsd": 52,
+      "layoutId": "minibus-18",
+      "fallbackArt": "desert",
+      "highlights": [
+        "Small-group 18-seat vibe",
+        "Cooler & tripod room",
+        "Downtown Palm Springs stop"
+      ],
+      "pickupStops": [
+        {
+          "id": "la-silverlake",
+          "name": "Silver Lake Junction",
+          "address": "3900 Sunset Blvd, Los Angeles",
+          "minutesOffset": 0,
+          "notes": "Corner of Sunset & Maltman"
+        },
+        {
+          "id": "la-dtla",
+          "name": "Arts District",
+          "address": "812 E 3rd St, Los Angeles",
+          "minutesOffset": 20,
+          "notes": "Curb outside coffee roaster"
+        },
+        {
+          "id": "ps-airport",
+          "name": "Palm Springs Center",
+          "address": "140 N Palm Canyon Dr, Palm Springs",
+          "minutesOffset": 115,
+          "notes": "Drop-off & pickup stop"
+        }
+      ],
+      "departures": [
+        {
+          "id": "jt-0900",
+          "time": "09:00",
+          "label": "9:00 AM Desert Sun",
+          "busNumber": "SB-603",
+          "baseFareAdjustment": 0
+        },
+        {
+          "id": "jt-1230",
+          "time": "12:30",
+          "label": "12:30 PM Midday Cruiser",
+          "busNumber": "SB-607",
+          "baseFareAdjustment": -2
+        },
+        {
+          "id": "jt-1600",
+          "time": "16:00",
+          "label": "4:00 PM Golden Hour",
+          "busNumber": "SB-611",
+          "baseFareAdjustment": 4
+        }
+      ]
+    }
+  ],
+  "layouts": [
+    {
+      "id": "minibus-18",
+      "name": "18-Seat Executive Minibus",
+      "capacity": 18,
+      "rows": 6,
+      "gridCols": 4,
+      "aisleCol": 1,
+      "description": "Intimate 1+2 leather seating ideal for wine weekends, family outings, and small celebrations.",
+      "amenities": [
+        "Wi-Fi",
+        "USB-C at every seat",
+        "Overhead racks",
+        "Rear luggage bay",
+        "Climate control"
+      ],
+      "seats": [
+        {
+          "id": "1A",
+          "row": 1,
+          "col": 0,
+          "label": "1A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "front_row",
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "1B",
+          "row": 1,
+          "col": 2,
+          "label": "1B",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "front_row",
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "1C",
+          "row": 1,
+          "col": 3,
+          "label": "1C",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "front_row",
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "2A",
+          "row": 2,
+          "col": 0,
+          "label": "2A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "2B",
+          "row": 2,
+          "col": 2,
+          "label": "2B",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "2C",
+          "row": 2,
+          "col": 3,
+          "label": "2C",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "3A",
+          "row": 3,
+          "col": 0,
+          "label": "3A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "3B",
+          "row": 3,
+          "col": 2,
+          "label": "3B",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "3C",
+          "row": 3,
+          "col": 3,
+          "label": "3C",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "4A",
+          "row": 4,
+          "col": 0,
+          "label": "4A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "4B",
+          "row": 4,
+          "col": 2,
+          "label": "4B",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "4C",
+          "row": 4,
+          "col": 3,
+          "label": "4C",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "5A",
+          "row": 5,
+          "col": 0,
+          "label": "5A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "5B",
+          "row": 5,
+          "col": 2,
+          "label": "5B",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "5C",
+          "row": 5,
+          "col": 3,
+          "label": "5C",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "6A",
+          "row": 6,
+          "col": 0,
+          "label": "6A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "rear_bench"
+          ]
+        },
+        {
+          "id": "6B",
+          "row": 6,
+          "col": 1,
+          "label": "6B",
+          "side": "center",
+          "position": "middle",
+          "features": [
+            "rear_bench"
+          ]
+        },
+        {
+          "id": "6C",
+          "row": 6,
+          "col": 2,
+          "label": "6C",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "rear_bench"
+          ]
+        }
+      ],
+      "landmarks": [
+        {
+          "id": "mb-driver",
+          "type": "driver",
+          "label": "Driver",
+          "rowStart": 0,
+          "colStart": 0,
+          "colSpan": 1
+        },
+        {
+          "id": "mb-door",
+          "type": "door",
+          "label": "Entry",
+          "rowStart": 0,
+          "colStart": 2,
+          "colSpan": 2
+        },
+        {
+          "id": "mb-luggage",
+          "type": "luggage",
+          "label": "Luggage Bay",
+          "rowStart": 7,
+          "colStart": 0,
+          "colSpan": 4
+        }
+      ]
+    },
+    {
+      "id": "coach-32",
+      "name": "32-Seat Touring Coach",
+      "capacity": 32,
+      "rows": 8,
+      "gridCols": 5,
+      "aisleCol": 2,
+      "description": "Spacious 2+2 coach with wide reclining seats, panoramic windows, and a rear restroom.",
+      "amenities": [
+        "Wi-Fi",
+        "Power outlets",
+        "Restroom (WC)",
+        "Reclining seats",
+        "Underfloor luggage"
+      ],
+      "seats": [
+        {
+          "id": "1A",
+          "row": 1,
+          "col": 0,
+          "label": "1A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "front_row",
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "1B",
+          "row": 1,
+          "col": 1,
+          "label": "1B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "front_row",
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "1C",
+          "row": 1,
+          "col": 3,
+          "label": "1C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "front_row",
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "1D",
+          "row": 1,
+          "col": 4,
+          "label": "1D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "front_row",
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "2A",
+          "row": 2,
+          "col": 0,
+          "label": "2A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "2B",
+          "row": 2,
+          "col": 1,
+          "label": "2B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "2C",
+          "row": 2,
+          "col": 3,
+          "label": "2C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "2D",
+          "row": 2,
+          "col": 4,
+          "label": "2D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "3A",
+          "row": 3,
+          "col": 0,
+          "label": "3A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "3B",
+          "row": 3,
+          "col": 1,
+          "label": "3B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "3C",
+          "row": 3,
+          "col": 3,
+          "label": "3C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "3D",
+          "row": 3,
+          "col": 4,
+          "label": "3D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "4A",
+          "row": 4,
+          "col": 0,
+          "label": "4A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "4B",
+          "row": 4,
+          "col": 1,
+          "label": "4B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "4C",
+          "row": 4,
+          "col": 3,
+          "label": "4C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "4D",
+          "row": 4,
+          "col": 4,
+          "label": "4D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "5A",
+          "row": 5,
+          "col": 0,
+          "label": "5A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "5B",
+          "row": 5,
+          "col": 1,
+          "label": "5B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "5C",
+          "row": 5,
+          "col": 3,
+          "label": "5C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "5D",
+          "row": 5,
+          "col": 4,
+          "label": "5D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "6A",
+          "row": 6,
+          "col": 0,
+          "label": "6A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "6B",
+          "row": 6,
+          "col": 1,
+          "label": "6B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "6C",
+          "row": 6,
+          "col": 3,
+          "label": "6C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "6D",
+          "row": 6,
+          "col": 4,
+          "label": "6D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "7A",
+          "row": 7,
+          "col": 0,
+          "label": "7A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "7B",
+          "row": 7,
+          "col": 1,
+          "label": "7B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "7C",
+          "row": 7,
+          "col": 3,
+          "label": "7C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "7D",
+          "row": 7,
+          "col": 4,
+          "label": "7D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "8A",
+          "row": 8,
+          "col": 0,
+          "label": "8A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "8B",
+          "row": 8,
+          "col": 1,
+          "label": "8B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "8C",
+          "row": 8,
+          "col": 3,
+          "label": "8C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "8D",
+          "row": 8,
+          "col": 4,
+          "label": "8D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        }
+      ],
+      "landmarks": [
+        {
+          "id": "c32-driver",
+          "type": "driver",
+          "label": "Driver",
+          "rowStart": 0,
+          "colStart": 0,
+          "colSpan": 2
+        },
+        {
+          "id": "c32-door",
+          "type": "door",
+          "label": "Boarding Door",
+          "rowStart": 0,
+          "colStart": 3,
+          "colSpan": 2
+        },
+        {
+          "id": "c32-luggage",
+          "type": "luggage",
+          "label": "Underfloor Luggage",
+          "rowStart": 9,
+          "colStart": 0,
+          "colSpan": 3
+        },
+        {
+          "id": "c32-wc",
+          "type": "wc",
+          "label": "WC",
+          "rowStart": 9,
+          "colStart": 3,
+          "colSpan": 2
+        }
+      ]
+    },
+    {
+      "id": "luxury-48",
+      "name": "48-Seat Luxury Coach",
+      "capacity": 48,
+      "rows": 12,
+      "gridCols": 5,
+      "aisleCol": 2,
+      "description": "Flagship long-distance coach built for ski trips, weddings, and large friend squads with full galley & WC.",
+      "amenities": [
+        "Starlink Wi-Fi",
+        "AC & USB-C",
+        "Mid-cabin galley",
+        "Rear WC",
+        "Ski & bike bay"
+      ],
+      "seats": [
+        {
+          "id": "1A",
+          "row": 1,
+          "col": 0,
+          "label": "1A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "front_row",
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "1B",
+          "row": 1,
+          "col": 1,
+          "label": "1B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "front_row",
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "1C",
+          "row": 1,
+          "col": 3,
+          "label": "1C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "front_row",
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "1D",
+          "row": 1,
+          "col": 4,
+          "label": "1D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "front_row",
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "2A",
+          "row": 2,
+          "col": 0,
+          "label": "2A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "2B",
+          "row": 2,
+          "col": 1,
+          "label": "2B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "2C",
+          "row": 2,
+          "col": 3,
+          "label": "2C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "2D",
+          "row": 2,
+          "col": 4,
+          "label": "2D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "3A",
+          "row": 3,
+          "col": 0,
+          "label": "3A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "3B",
+          "row": 3,
+          "col": 1,
+          "label": "3B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "3C",
+          "row": 3,
+          "col": 3,
+          "label": "3C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "3D",
+          "row": 3,
+          "col": 4,
+          "label": "3D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "4A",
+          "row": 4,
+          "col": 0,
+          "label": "4A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "4B",
+          "row": 4,
+          "col": 1,
+          "label": "4B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "4C",
+          "row": 4,
+          "col": 3,
+          "label": "4C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "4D",
+          "row": 4,
+          "col": 4,
+          "label": "4D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "5A",
+          "row": 5,
+          "col": 0,
+          "label": "5A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "5B",
+          "row": 5,
+          "col": 1,
+          "label": "5B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "5C",
+          "row": 5,
+          "col": 3,
+          "label": "5C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "5D",
+          "row": 5,
+          "col": 4,
+          "label": "5D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "6A",
+          "row": 6,
+          "col": 0,
+          "label": "6A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "6B",
+          "row": 6,
+          "col": 1,
+          "label": "6B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "6C",
+          "row": 6,
+          "col": 3,
+          "label": "6C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "6D",
+          "row": 6,
+          "col": 4,
+          "label": "6D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "7A",
+          "row": 7,
+          "col": 0,
+          "label": "7A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "7B",
+          "row": 7,
+          "col": 1,
+          "label": "7B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "7C",
+          "row": 7,
+          "col": 3,
+          "label": "7C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "7D",
+          "row": 7,
+          "col": 4,
+          "label": "7D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "extra_legroom",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "8A",
+          "row": 8,
+          "col": 0,
+          "label": "8A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "8B",
+          "row": 8,
+          "col": 1,
+          "label": "8B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "8C",
+          "row": 8,
+          "col": 3,
+          "label": "8C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "8D",
+          "row": 8,
+          "col": 4,
+          "label": "8D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "9A",
+          "row": 9,
+          "col": 0,
+          "label": "9A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "9B",
+          "row": 9,
+          "col": 1,
+          "label": "9B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "9C",
+          "row": 9,
+          "col": 3,
+          "label": "9C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "9D",
+          "row": 9,
+          "col": 4,
+          "label": "9D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "10A",
+          "row": 10,
+          "col": 0,
+          "label": "10A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "10B",
+          "row": 10,
+          "col": 1,
+          "label": "10B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "10C",
+          "row": 10,
+          "col": 3,
+          "label": "10C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "10D",
+          "row": 10,
+          "col": 4,
+          "label": "10D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "11A",
+          "row": 11,
+          "col": 0,
+          "label": "11A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "11B",
+          "row": 11,
+          "col": 1,
+          "label": "11B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "11C",
+          "row": 11,
+          "col": 3,
+          "label": "11C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "11D",
+          "row": 11,
+          "col": 4,
+          "label": "11D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "12A",
+          "row": 12,
+          "col": 0,
+          "label": "12A",
+          "side": "left",
+          "position": "window",
+          "features": [
+            "rear_bench",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "12B",
+          "row": 12,
+          "col": 1,
+          "label": "12B",
+          "side": "left",
+          "position": "aisle",
+          "features": [
+            "rear_bench",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "12C",
+          "row": 12,
+          "col": 3,
+          "label": "12C",
+          "side": "right",
+          "position": "aisle",
+          "features": [
+            "rear_bench",
+            "power_outlet"
+          ]
+        },
+        {
+          "id": "12D",
+          "row": 12,
+          "col": 4,
+          "label": "12D",
+          "side": "right",
+          "position": "window",
+          "features": [
+            "rear_bench",
+            "power_outlet"
+          ]
+        }
+      ],
+      "landmarks": [
+        {
+          "id": "l48-driver",
+          "type": "driver",
+          "label": "Driver",
+          "rowStart": 0,
+          "colStart": 0,
+          "colSpan": 2
+        },
+        {
+          "id": "l48-door",
+          "type": "door",
+          "label": "Front Entry",
+          "rowStart": 0,
+          "colStart": 3,
+          "colSpan": 2
+        },
+        {
+          "id": "l48-galley",
+          "type": "galley",
+          "label": "Water & Snack Galley",
+          "rowStart": 13,
+          "colStart": 0,
+          "colSpan": 2
+        },
+        {
+          "id": "l48-luggage",
+          "type": "luggage",
+          "label": "Ski / Gear Bay",
+          "rowStart": 13,
+          "colStart": 2,
+          "colSpan": 1
+        },
+        {
+          "id": "l48-wc",
+          "type": "wc",
+          "label": "Restroom (WC)",
+          "rowStart": 13,
+          "colStart": 3,
+          "colSpan": 2
+        }
+      ]
+    }
+  ],
+  "trips": [
+    {
+      "id": "trip-napa-30",
+      "inviteCode": "NAPA30",
+      "name": "Maya's 30th Wine Weekend",
+      "occasion": "Birthday Weekend",
+      "routeId": "sf-napa",
+      "departureId": "napa-0830",
+      "departureDate": "2027-01-16",
+      "busNumber": "SB-104",
+      "layoutId": "minibus-18",
+      "seatHoldDeadline": "2027-01-01T19:14:04.771Z",
+      "paymentMode": "individual",
+      "organizerNote": "Bring a light jacket for the evening vineyard dinner. Cooler is loaded in the rear luggage bay.",
+      "createdAt": "2026-12-28T07:14:04.771Z",
+      "updatedAt": "2026-12-31T04:14:04.771Z",
+      "unavailableSeatIds": [
+        "6A",
+        "6C"
+      ],
+      "returnLeg": {
+        "enabled": true,
+        "departureId": "napa-1330",
+        "departureDate": "2027-01-18",
+        "busNumber": "SB-119",
+        "unavailableSeatIds": [
+          "6B",
+          "6C"
+        ]
+      },
+      "passengers": [
+        {
+          "id": "p-napa-1",
+          "name": "Maya Patel",
+          "email": "maya.patel@example.com",
+          "phone": "(415) 555-0142",
+          "isOrganizer": true,
+          "pickupStopId": "sf-ferry",
+          "seatId": "1B",
+          "returnSeatId": "1B",
+          "seatHoldExpiresAt": null,
+          "baggageCount": 2,
+          "addOns": [
+            "priority_boarding",
+            "snack_box"
+          ],
+          "dietaryNotes": "Vegetarian",
+          "accessibilityNotes": "",
+          "seatPreferences": [
+            "near_front",
+            "aisle"
+          ],
+          "sitWithPassengerId": "p-napa-2",
+          "rsvpStatus": "paid",
+          "boardingCheckedIn": true,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-28T07:14:04.771Z",
+          "partyTag": "Organizers",
+          "lastNudgedAt": null
+        },
+        {
+          "id": "p-napa-2",
+          "name": "Devon Brooks",
+          "email": "devon.b@example.com",
+          "phone": "(415) 555-0188",
+          "pickupStopId": "sf-ferry",
+          "seatId": "1C",
+          "returnSeatId": "1C",
+          "seatHoldExpiresAt": null,
+          "baggageCount": 1,
+          "addOns": [
+            "priority_boarding"
+          ],
+          "dietaryNotes": "",
+          "accessibilityNotes": "",
+          "seatPreferences": [
+            "window"
+          ],
+          "sitWithPassengerId": "p-napa-1",
+          "rsvpStatus": "paid",
+          "boardingCheckedIn": true,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-28T09:14:04.771Z",
+          "partyTag": "Organizers",
+          "lastNudgedAt": null
+        },
+        {
+          "id": "p-napa-3",
+          "name": "Chloe Park",
+          "email": "chloe.park@example.com",
+          "phone": "(415) 555-0131",
+          "pickupStopId": "sf-marina",
+          "seatId": "2B",
+          "returnSeatId": "2B",
+          "seatHoldExpiresAt": null,
+          "baggageCount": 1,
+          "addOns": [
+            "snack_box"
+          ],
+          "dietaryNotes": "Gluten-free",
+          "accessibilityNotes": "",
+          "seatPreferences": [
+            "window"
+          ],
+          "sitWithPassengerId": null,
+          "rsvpStatus": "paid",
+          "boardingCheckedIn": false,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-28T15:14:04.771Z",
+          "lastNudgedAt": null
+        },
+        {
+          "id": "p-napa-4",
+          "name": "Jordan Rivera",
+          "email": "jordan.r@example.com",
+          "phone": "(415) 555-0194",
+          "pickupStopId": "sf-marina",
+          "seatId": "2C",
+          "returnSeatId": "2C",
+          "seatHoldExpiresAt": null,
+          "baggageCount": 2,
+          "addOns": [],
+          "dietaryNotes": "",
+          "accessibilityNotes": "Prefers aisle legroom",
+          "seatPreferences": [
+            "aisle"
+          ],
+          "sitWithPassengerId": null,
+          "rsvpStatus": "confirmed",
+          "boardingCheckedIn": false,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-28T23:14:04.771Z",
+          "lastNudgedAt": "2026-12-30T11:14:04.771Z"
+        },
+        {
+          "id": "p-napa-5",
+          "name": "Priya Nair",
+          "email": "priya.nair@example.com",
+          "phone": "(415) 555-0170",
+          "pickupStopId": "sausalito",
+          "seatId": "3A",
+          "returnSeatId": null,
+          "seatHoldExpiresAt": "2026-12-31T03:14:04.771Z",
+          "baggageCount": 1,
+          "addOns": [],
+          "dietaryNotes": "Dairy-free",
+          "accessibilityNotes": "",
+          "seatPreferences": [
+            "window"
+          ],
+          "sitWithPassengerId": null,
+          "rsvpStatus": "holding",
+          "boardingCheckedIn": false,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-29T07:14:04.771Z",
+          "lastNudgedAt": "2026-12-31T01:14:04.771Z"
+        },
+        {
+          "id": "p-napa-6",
+          "name": "Hannah Cole",
+          "email": "hannah.c@example.com",
+          "phone": "(415) 555-0126",
+          "pickupStopId": "sf-ferry",
+          "seatId": "3B",
+          "returnSeatId": "3B",
+          "seatHoldExpiresAt": "2027-01-01T05:14:04.771Z",
+          "baggageCount": 1,
+          "addOns": [
+            "snack_box"
+          ],
+          "dietaryNotes": "",
+          "accessibilityNotes": "",
+          "seatPreferences": [
+            "motion_sensitive"
+          ],
+          "sitWithPassengerId": null,
+          "rsvpStatus": "holding",
+          "boardingCheckedIn": false,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-29T19:14:04.771Z",
+          "lastNudgedAt": null
+        },
+        {
+          "id": "p-napa-7",
+          "name": "Marcus Kim",
+          "email": "marcus.k@example.com",
+          "phone": "(415) 555-0163",
+          "pickupStopId": "sausalito",
+          "seatId": "3C",
+          "returnSeatId": "3C",
+          "seatHoldExpiresAt": null,
+          "baggageCount": 2,
+          "addOns": [],
+          "dietaryNotes": "Nut allergy",
+          "accessibilityNotes": "",
+          "seatPreferences": [],
+          "sitWithPassengerId": null,
+          "rsvpStatus": "confirmed",
+          "boardingCheckedIn": false,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-30T01:14:04.771Z",
+          "lastNudgedAt": null
+        },
+        {
+          "id": "p-napa-8",
+          "name": "Tessa Morales",
+          "email": "tessa.m@example.com",
+          "phone": "(415) 555-0119",
+          "pickupStopId": "sf-marina",
+          "seatId": null,
+          "returnSeatId": null,
+          "seatHoldExpiresAt": null,
+          "baggageCount": 1,
+          "addOns": [],
+          "dietaryNotes": "",
+          "accessibilityNotes": "",
+          "seatPreferences": [
+            "window",
+            "near_front"
+          ],
+          "sitWithPassengerId": null,
+          "rsvpStatus": "invited",
+          "boardingCheckedIn": false,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-30T13:14:04.771Z",
+          "lastNudgedAt": null
+        }
+      ],
+      "payments": [
+        {
+          "id": "pay-napa-1",
+          "tripId": "trip-napa-30",
+          "passengerId": "p-napa-1",
+          "coveredPassengerIds": [
+            "p-napa-1"
+          ],
+          "amountUsd": 113,
+          "baseFareUsd": 44,
+          "baggageFeeUsd": 12,
+          "addOnsUsd": 17,
+          "status": "paid",
+          "methodLabel": "Apple Pay",
+          "receiptNumber": "SB-RCT-84102",
+          "paidAt": "2026-12-28T11:14:04.771Z",
+          "dueDate": "2027-01-01T19:14:04.771Z"
+        },
+        {
+          "id": "pay-napa-2",
+          "tripId": "trip-napa-30",
+          "passengerId": "p-napa-2",
+          "coveredPassengerIds": [
+            "p-napa-2"
+          ],
+          "amountUsd": 92,
+          "baseFareUsd": 44,
+          "baggageFeeUsd": 0,
+          "addOnsUsd": 8,
+          "status": "paid",
+          "methodLabel": "Visa •••• 4242",
+          "receiptNumber": "SB-RCT-84109",
+          "paidAt": "2026-12-28T14:14:04.771Z",
+          "dueDate": "2027-01-01T19:14:04.771Z"
+        },
+        {
+          "id": "pay-napa-3",
+          "tripId": "trip-napa-30",
+          "passengerId": "p-napa-3",
+          "coveredPassengerIds": [
+            "p-napa-3"
+          ],
+          "amountUsd": 93,
+          "baseFareUsd": 44,
+          "baggageFeeUsd": 0,
+          "addOnsUsd": 9,
+          "status": "paid",
+          "methodLabel": "Mastercard •••• 8810",
+          "receiptNumber": "SB-RCT-84115",
+          "paidAt": "2026-12-29T01:14:04.771Z",
+          "dueDate": "2027-01-01T19:14:04.771Z"
+        },
+        {
+          "id": "pay-napa-4",
+          "tripId": "trip-napa-30",
+          "passengerId": "p-napa-4",
+          "coveredPassengerIds": [
+            "p-napa-4"
+          ],
+          "amountUsd": 96,
+          "baseFareUsd": 44,
+          "baggageFeeUsd": 12,
+          "addOnsUsd": 0,
+          "status": "pending",
+          "methodLabel": "Pending",
+          "receiptNumber": null,
+          "paidAt": null,
+          "dueDate": "2027-01-01T19:14:04.771Z"
+        },
+        {
+          "id": "pay-napa-5",
+          "tripId": "trip-napa-30",
+          "passengerId": "p-napa-5",
+          "coveredPassengerIds": [
+            "p-napa-5"
+          ],
+          "amountUsd": 84,
+          "baseFareUsd": 44,
+          "baggageFeeUsd": 0,
+          "addOnsUsd": 0,
+          "status": "overdue",
+          "methodLabel": "Pending",
+          "receiptNumber": null,
+          "paidAt": null,
+          "dueDate": "2026-12-31T03:14:04.771Z"
+        },
+        {
+          "id": "pay-napa-6",
+          "tripId": "trip-napa-30",
+          "passengerId": "p-napa-6",
+          "coveredPassengerIds": [
+            "p-napa-6"
+          ],
+          "amountUsd": 93,
+          "baseFareUsd": 44,
+          "baggageFeeUsd": 0,
+          "addOnsUsd": 9,
+          "status": "pending",
+          "methodLabel": "Pending",
+          "receiptNumber": null,
+          "paidAt": null,
+          "dueDate": "2027-01-01T05:14:04.771Z"
+        },
+        {
+          "id": "pay-napa-7",
+          "tripId": "trip-napa-30",
+          "passengerId": "p-napa-7",
+          "coveredPassengerIds": [
+            "p-napa-7"
+          ],
+          "amountUsd": 96,
+          "baseFareUsd": 44,
+          "baggageFeeUsd": 12,
+          "addOnsUsd": 0,
+          "status": "pending",
+          "methodLabel": "Pending",
+          "receiptNumber": null,
+          "paidAt": null,
+          "dueDate": "2027-01-01T19:14:04.771Z"
+        },
+        {
+          "id": "pay-napa-8",
+          "tripId": "trip-napa-30",
+          "passengerId": "p-napa-8",
+          "coveredPassengerIds": [
+            "p-napa-8"
+          ],
+          "amountUsd": 84,
+          "baseFareUsd": 44,
+          "baggageFeeUsd": 0,
+          "addOnsUsd": 0,
+          "status": "pending",
+          "methodLabel": "Pending",
+          "receiptNumber": null,
+          "paidAt": null,
+          "dueDate": "2027-01-01T19:14:04.771Z"
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "it-napa-1",
+          "time": "10:20 AM",
+          "title": "Arrive at Oxbow Public Market",
+          "location": "610 1st St, Napa",
+          "notes": "Grab espresso and pastries before heading north.",
+          "category": "food"
+        },
+        {
+          "id": "it-napa-2",
+          "time": "11:30 AM",
+          "title": "Private Estate Tasting",
+          "location": "Yountville",
+          "notes": "Group table reserved under Maya Patel (8 guests).",
+          "category": "activity"
+        }
+      ],
+      "polls": [
+        {
+          "id": "poll-napa-dep",
+          "question": "Which outbound departure works best for Friday?",
+          "kind": "departure",
+          "status": "open",
+          "createdAt": "2026-12-29T19:14:04.771Z",
+          "options": [
+            {
+              "id": "opt-napa-1",
+              "label": "8:30 AM Morning Pour",
+              "sublabel": "Bus SB-104 · Arrive 10:20 AM",
+              "linkedDepartureId": "napa-0830",
+              "votes": [
+                "Maya Patel",
+                "Devon Brooks",
+                "Chloe Park",
+                "Hannah Cole"
+              ]
+            },
+            {
+              "id": "opt-napa-2",
+              "label": "10:30 AM Late Morning",
+              "sublabel": "Bus SB-108 · Arrive 12:20 PM (+$4)",
+              "linkedDepartureId": "napa-1030",
+              "votes": [
+                "Jordan Rivera",
+                "Marcus Kim"
+              ]
+            },
+            {
+              "id": "opt-napa-3",
+              "label": "1:30 PM Afternoon",
+              "sublabel": "Bus SB-112 · Arrive 3:20 PM (-$4)",
+              "linkedDepartureId": "napa-1330",
+              "votes": [
+                "Priya Nair"
+              ]
+            }
+          ]
+        }
+      ],
+      "packingItems": [
+        {
+          "id": "pk-napa-1",
+          "label": "Rolling Cooler + Ice Packs",
+          "category": "food",
+          "quantity": 1,
+          "assigneePassengerId": "p-napa-1",
+          "assigneeName": "Maya Patel",
+          "packed": true,
+          "notes": "Fits in rear luggage bay"
+        },
+        {
+          "id": "pk-napa-2",
+          "label": "Portable Bluetooth Speaker",
+          "category": "essentials",
+          "quantity": 1,
+          "assigneePassengerId": "p-napa-2",
+          "assigneeName": "Devon Brooks",
+          "packed": false,
+          "notes": "For the Airbnb patio"
+        },
+        {
+          "id": "pk-napa-3",
+          "label": "Sparkling Water & Cheese Board",
+          "category": "food",
+          "quantity": 2,
+          "assigneePassengerId": "p-napa-3",
+          "assigneeName": "Chloe Park",
+          "packed": false
+        },
+        {
+          "id": "pk-napa-4",
+          "label": "Blankets for Evening Tasting",
+          "category": "essentials",
+          "quantity": 4,
+          "assigneePassengerId": null,
+          "assigneeName": null,
+          "packed": false
+        }
+      ],
+      "sharedExpenses": [
+        {
+          "id": "exp-napa-1",
+          "title": "Yountville Cottage Deposit",
+          "category": "lodging",
+          "paidByPassengerId": "p-napa-1",
+          "amountUsd": 640,
+          "splitPassengerIds": [
+            "p-napa-1",
+            "p-napa-2",
+            "p-napa-3",
+            "p-napa-4",
+            "p-napa-5",
+            "p-napa-6",
+            "p-napa-7",
+            "p-napa-8"
+          ],
+          "date": "2026-12-27",
+          "notes": "First 50% booking deposit"
+        },
+        {
+          "id": "exp-napa-2",
+          "title": "Charcuterie & Picnic Groceries",
+          "category": "food",
+          "paidByPassengerId": "p-napa-3",
+          "amountUsd": 128,
+          "splitPassengerIds": [
+            "p-napa-1",
+            "p-napa-2",
+            "p-napa-3",
+            "p-napa-4"
+          ],
+          "date": "2026-12-30"
+        }
+      ],
+      "reminders": [
+        {
+          "id": "rem-napa-1",
+          "sentAt": "2026-12-31T01:14:04.771Z",
+          "recipientPassengerIds": [
+            "p-napa-5"
+          ],
+          "recipientNames": [
+            "Priya Nair"
+          ],
+          "channel": "email",
+          "subject": "Quick nudge: Maya's 30th Wine Weekend seat hold",
+          "message": "Hi Priya, your provisional hold on Seat 3A is expiring soon — please confirm your RSVP when you get a chance!"
+        }
+      ],
+      "tripDayStatus": {
+        "phase": "boarding",
+        "currentStopId": "sf-ferry",
+        "delayMinutes": 0,
+        "driverName": "Carlos Mendez",
+        "driverPhone": "(415) 555-0108",
+        "coachPlate": "8SQB104",
+        "lastUpdatedAt": "2026-12-31T06:14:04.771Z",
+        "alerts": [
+          {
+            "id": "al-napa-1",
+            "message": "Coach SB-104 is staged at Ferry Building curbside bay 2. Luggage bay opens 15 min prior.",
+            "stopId": "sf-ferry",
+            "author": "Maya Patel",
+            "createdAt": "2026-12-31T06:14:04.771Z"
+          }
+        ]
+      }
+    },
+    {
+      "id": "trip-tahoe-crew",
+      "inviteCode": "TAHOE9",
+      "name": "Sierra Snow Crew Trip",
+      "occasion": "Annual Ski Weekend",
+      "routeId": "sf-tahoe",
+      "departureId": "tah-0900",
+      "departureDate": "2027-01-24",
+      "busNumber": "SB-306",
+      "layoutId": "luxury-48",
+      "seatHoldDeadline": "2027-01-02T07:14:04.771Z",
+      "paymentMode": "individual",
+      "organizerNote": "Ski & snowboard bags go underneath the coach first. Label all boot bags clearly before boarding.",
+      "createdAt": "2026-12-27T07:14:04.771Z",
+      "updatedAt": "2026-12-31T05:14:04.771Z",
+      "unavailableSeatIds": [
+        "1A",
+        "1B",
+        "3A",
+        "3B",
+        "6C",
+        "6D"
+      ],
+      "returnLeg": {
+        "enabled": true,
+        "departureId": "tah-1400",
+        "departureDate": "2027-01-26",
+        "busNumber": "SB-318",
+        "unavailableSeatIds": [
+          "1A",
+          "1B",
+          "4C",
+          "4D"
+        ]
+      },
+      "passengers": [
+        {
+          "id": "p-tah-1",
+          "name": "Liam Carter",
+          "email": "liam.carter@example.com",
+          "phone": "(510) 555-0148",
+          "isOrganizer": true,
+          "pickupStopId": "sf-civic",
+          "seatId": "1C",
+          "returnSeatId": "1C",
+          "seatHoldExpiresAt": null,
+          "baggageCount": 2,
+          "addOns": [
+            "priority_boarding"
+          ],
+          "dietaryNotes": "",
+          "accessibilityNotes": "",
+          "seatPreferences": [
+            "near_front",
+            "aisle"
+          ],
+          "sitWithPassengerId": "p-tah-2",
+          "rsvpStatus": "paid",
+          "boardingCheckedIn": true,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-27T07:14:04.771Z",
+          "lastNudgedAt": null
+        },
+        {
+          "id": "p-tah-2",
+          "name": "Elena Gomez",
+          "email": "elena.g@example.com",
+          "phone": "(510) 555-0177",
+          "pickupStopId": "sf-civic",
+          "seatId": "1D",
+          "returnSeatId": "1D",
+          "seatHoldExpiresAt": null,
+          "baggageCount": 2,
+          "addOns": [
+            "snack_box"
+          ],
+          "dietaryNotes": "Vegan",
+          "accessibilityNotes": "",
+          "seatPreferences": [
+            "window"
+          ],
+          "sitWithPassengerId": "p-tah-1",
+          "rsvpStatus": "paid",
+          "boardingCheckedIn": false,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-27T13:14:04.771Z",
+          "lastNudgedAt": null
+        },
+        {
+          "id": "p-tah-3",
+          "name": "Sarah Miller",
+          "email": "sarah.miller@example.com",
+          "phone": "(510) 555-0192",
+          "pickupStopId": "oak-rockridge",
+          "seatId": "9A",
+          "returnSeatId": "2A",
+          "seatHoldExpiresAt": null,
+          "baggageCount": 2,
+          "addOns": [
+            "priority_boarding"
+          ],
+          "dietaryNotes": "",
+          "accessibilityNotes": "Traveling with two young kids — prefers sitting together near the front",
+          "seatPreferences": [
+            "near_front",
+            "motion_sensitive"
+          ],
+          "sitWithPassengerId": "p-tah-4",
+          "rsvpStatus": "confirmed",
+          "boardingCheckedIn": false,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-27T21:14:04.771Z",
+          "partyTag": "Miller Family",
+          "lastNudgedAt": "2026-12-30T19:14:04.771Z"
+        },
+        {
+          "id": "p-tah-4",
+          "name": "Leo Miller",
+          "email": "sarah.miller@example.com",
+          "phone": "(510) 555-0192",
+          "pickupStopId": "oak-rockridge",
+          "seatId": "10D",
+          "returnSeatId": "2B",
+          "seatHoldExpiresAt": null,
+          "baggageCount": 1,
+          "addOns": [
+            "snack_box"
+          ],
+          "dietaryNotes": "No peanuts",
+          "accessibilityNotes": "Child (age 8) — needs seat next to Sarah Miller",
+          "seatPreferences": [
+            "near_front",
+            "window"
+          ],
+          "sitWithPassengerId": "p-tah-3",
+          "rsvpStatus": "confirmed",
+          "boardingCheckedIn": false,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-27T21:14:04.771Z",
+          "partyTag": "Miller Family",
+          "lastNudgedAt": null
+        },
+        {
+          "id": "p-tah-5",
+          "name": "Nora Miller",
+          "email": "sarah.miller@example.com",
+          "phone": "(510) 555-0192",
+          "pickupStopId": "oak-rockridge",
+          "seatId": "11B",
+          "returnSeatId": "2C",
+          "seatHoldExpiresAt": null,
+          "baggageCount": 1,
+          "addOns": [
+            "snack_box"
+          ],
+          "dietaryNotes": "No peanuts",
+          "accessibilityNotes": "Child (age 6) — needs seat next to Sarah Miller",
+          "seatPreferences": [
+            "near_front"
+          ],
+          "sitWithPassengerId": "p-tah-3",
+          "rsvpStatus": "confirmed",
+          "boardingCheckedIn": false,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-27T21:14:04.771Z",
+          "partyTag": "Miller Family",
+          "lastNudgedAt": null
+        },
+        {
+          "id": "p-tah-6",
+          "name": "Noah Bennett",
+          "email": "noah.b@example.com",
+          "phone": "(916) 555-0155",
+          "pickupStopId": "sac-station",
+          "seatId": "4A",
+          "returnSeatId": "4A",
+          "seatHoldExpiresAt": null,
+          "baggageCount": 2,
+          "addOns": [],
+          "dietaryNotes": "",
+          "accessibilityNotes": "",
+          "seatPreferences": [
+            "window"
+          ],
+          "sitWithPassengerId": null,
+          "rsvpStatus": "paid",
+          "boardingCheckedIn": false,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-28T09:14:04.771Z",
+          "lastNudgedAt": null
+        },
+        {
+          "id": "p-tah-7",
+          "name": "Ava Sullivan",
+          "email": "ava.s@example.com",
+          "phone": "(916) 555-0120",
+          "pickupStopId": "sac-station",
+          "seatId": "4B",
+          "returnSeatId": null,
+          "seatHoldExpiresAt": "2026-12-31T05:14:04.771Z",
+          "baggageCount": 1,
+          "addOns": [],
+          "dietaryNotes": "Pescatarian",
+          "accessibilityNotes": "",
+          "seatPreferences": [
+            "aisle"
+          ],
+          "sitWithPassengerId": null,
+          "rsvpStatus": "holding",
+          "boardingCheckedIn": false,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-28T17:14:04.771Z",
+          "lastNudgedAt": "2026-12-31T04:14:04.771Z"
+        },
+        {
+          "id": "p-tah-8",
+          "name": "Omar Hassan",
+          "email": "omar.h@example.com",
+          "phone": "(415) 555-0181",
+          "pickupStopId": "sf-civic",
+          "seatId": "5C",
+          "returnSeatId": "5C",
+          "seatHoldExpiresAt": null,
+          "baggageCount": 2,
+          "addOns": [
+            "priority_boarding",
+            "snack_box"
+          ],
+          "dietaryNotes": "Halal",
+          "accessibilityNotes": "",
+          "seatPreferences": [
+            "aisle"
+          ],
+          "sitWithPassengerId": null,
+          "rsvpStatus": "paid",
+          "boardingCheckedIn": false,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-29T01:14:04.771Z",
+          "lastNudgedAt": null
+        },
+        {
+          "id": "p-tah-9",
+          "name": "Grace Lin",
+          "email": "grace.lin@example.com",
+          "phone": "(510) 555-0166",
+          "pickupStopId": "oak-rockridge",
+          "seatId": "5D",
+          "returnSeatId": "5D",
+          "seatHoldExpiresAt": "2027-01-01T01:14:04.771Z",
+          "baggageCount": 1,
+          "addOns": [],
+          "dietaryNotes": "",
+          "accessibilityNotes": "",
+          "seatPreferences": [
+            "window"
+          ],
+          "sitWithPassengerId": null,
+          "rsvpStatus": "holding",
+          "boardingCheckedIn": false,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-29T15:14:04.771Z",
+          "lastNudgedAt": null
+        },
+        {
+          "id": "p-tah-10",
+          "name": "Daniel Cho",
+          "email": "daniel.cho@example.com",
+          "phone": "(415) 555-0139",
+          "pickupStopId": "sf-civic",
+          "seatId": null,
+          "returnSeatId": null,
+          "seatHoldExpiresAt": null,
+          "baggageCount": 1,
+          "addOns": [],
+          "dietaryNotes": "",
+          "accessibilityNotes": "",
+          "seatPreferences": [
+            "window"
+          ],
+          "sitWithPassengerId": null,
+          "rsvpStatus": "invited",
+          "boardingCheckedIn": false,
+          "returnCheckedIn": false,
+          "joinedAt": "2026-12-30T11:14:04.771Z",
+          "lastNudgedAt": null
+        }
+      ],
+      "payments": [
+        {
+          "id": "pay-tah-1",
+          "tripId": "trip-tahoe-crew",
+          "passengerId": "p-tah-1",
+          "coveredPassengerIds": [
+            "p-tah-1"
+          ],
+          "amountUsd": 150,
+          "baseFareUsd": 68,
+          "baggageFeeUsd": 12,
+          "addOnsUsd": 8,
+          "status": "paid",
+          "methodLabel": "Visa •••• 1190",
+          "receiptNumber": "SB-RCT-90411",
+          "paidAt": "2026-12-27T15:14:04.771Z",
+          "dueDate": "2027-01-02T07:14:04.771Z"
+        },
+        {
+          "id": "pay-tah-2",
+          "tripId": "trip-tahoe-crew",
+          "passengerId": "p-tah-2",
+          "coveredPassengerIds": [
+            "p-tah-2"
+          ],
+          "amountUsd": 151,
+          "baseFareUsd": 68,
+          "baggageFeeUsd": 12,
+          "addOnsUsd": 9,
+          "status": "paid",
+          "methodLabel": "Apple Pay",
+          "receiptNumber": "SB-RCT-90418",
+          "paidAt": "2026-12-28T00:14:04.771Z",
+          "dueDate": "2027-01-02T07:14:04.771Z"
+        },
+        {
+          "id": "pay-tah-3",
+          "tripId": "trip-tahoe-crew",
+          "passengerId": "p-tah-3",
+          "coveredPassengerIds": [
+            "p-tah-3"
+          ],
+          "amountUsd": 150,
+          "baseFareUsd": 68,
+          "baggageFeeUsd": 12,
+          "addOnsUsd": 8,
+          "status": "overdue",
+          "methodLabel": "Pending",
+          "receiptNumber": null,
+          "paidAt": null,
+          "dueDate": "2026-12-30T19:14:04.771Z"
+        },
+        {
+          "id": "pay-tah-4",
+          "tripId": "trip-tahoe-crew",
+          "passengerId": "p-tah-4",
+          "coveredPassengerIds": [
+            "p-tah-4"
+          ],
+          "amountUsd": 139,
+          "baseFareUsd": 68,
+          "baggageFeeUsd": 0,
+          "addOnsUsd": 9,
+          "status": "pending",
+          "methodLabel": "Pending",
+          "receiptNumber": null,
+          "paidAt": null,
+          "dueDate": "2027-01-02T07:14:04.771Z"
+        },
+        {
+          "id": "pay-tah-5",
+          "tripId": "trip-tahoe-crew",
+          "passengerId": "p-tah-5",
+          "coveredPassengerIds": [
+            "p-tah-5"
+          ],
+          "amountUsd": 139,
+          "baseFareUsd": 68,
+          "baggageFeeUsd": 0,
+          "addOnsUsd": 9,
+          "status": "pending",
+          "methodLabel": "Pending",
+          "receiptNumber": null,
+          "paidAt": null,
+          "dueDate": "2027-01-02T07:14:04.771Z"
+        },
+        {
+          "id": "pay-tah-6",
+          "tripId": "trip-tahoe-crew",
+          "passengerId": "p-tah-6",
+          "coveredPassengerIds": [
+            "p-tah-6"
+          ],
+          "amountUsd": 142,
+          "baseFareUsd": 68,
+          "baggageFeeUsd": 12,
+          "addOnsUsd": 0,
+          "status": "paid",
+          "methodLabel": "Mastercard •••• 3021",
+          "receiptNumber": "SB-RCT-90432",
+          "paidAt": "2026-12-29T05:14:04.771Z",
+          "dueDate": "2027-01-02T07:14:04.771Z"
+        },
+        {
+          "id": "pay-tah-7",
+          "tripId": "trip-tahoe-crew",
+          "passengerId": "p-tah-7",
+          "coveredPassengerIds": [
+            "p-tah-7"
+          ],
+          "amountUsd": 130,
+          "baseFareUsd": 68,
+          "baggageFeeUsd": 0,
+          "addOnsUsd": 0,
+          "status": "overdue",
+          "methodLabel": "Pending",
+          "receiptNumber": null,
+          "paidAt": null,
+          "dueDate": "2026-12-31T05:14:04.771Z"
+        },
+        {
+          "id": "pay-tah-8",
+          "tripId": "trip-tahoe-crew",
+          "passengerId": "p-tah-8",
+          "coveredPassengerIds": [
+            "p-tah-8"
+          ],
+          "amountUsd": 159,
+          "baseFareUsd": 68,
+          "baggageFeeUsd": 12,
+          "addOnsUsd": 17,
+          "status": "paid",
+          "methodLabel": "Visa •••• 9945",
+          "receiptNumber": "SB-RCT-90444",
+          "paidAt": "2026-12-29T19:14:04.771Z",
+          "dueDate": "2027-01-02T07:14:04.771Z"
+        },
+        {
+          "id": "pay-tah-9",
+          "tripId": "trip-tahoe-crew",
+          "passengerId": "p-tah-9",
+          "coveredPassengerIds": [
+            "p-tah-9"
+          ],
+          "amountUsd": 130,
+          "baseFareUsd": 68,
+          "baggageFeeUsd": 0,
+          "addOnsUsd": 0,
+          "status": "pending",
+          "methodLabel": "Pending",
+          "receiptNumber": null,
+          "paidAt": null,
+          "dueDate": "2027-01-01T01:14:04.771Z"
+        },
+        {
+          "id": "pay-tah-10",
+          "tripId": "trip-tahoe-crew",
+          "passengerId": "p-tah-10",
+          "coveredPassengerIds": [
+            "p-tah-10"
+          ],
+          "amountUsd": 130,
+          "baseFareUsd": 68,
+          "baggageFeeUsd": 0,
+          "addOnsUsd": 0,
+          "status": "pending",
+          "methodLabel": "Pending",
+          "receiptNumber": null,
+          "paidAt": null,
+          "dueDate": "2027-01-02T07:14:04.771Z"
+        }
+      ],
+      "itinerary": [
+        {
+          "id": "it-tah-1",
+          "time": "1:05 PM",
+          "title": "Arrive at Palisades Village",
+          "location": "Olympic Valley, CA",
+          "notes": "Drop gear at cabin lockboxes and grab trail lunch.",
+          "category": "travel"
+        }
+      ],
+      "polls": [
+        {
+          "id": "poll-tah-dep",
+          "question": "Should we switch to the earlier First Chair bus?",
+          "kind": "departure",
+          "status": "open",
+          "createdAt": "2026-12-30T07:14:04.771Z",
+          "options": [
+            {
+              "id": "opt-tah-1",
+              "label": "6:30 AM First Chair",
+              "sublabel": "Bus SB-302 · More ski time (+$6)",
+              "linkedDepartureId": "tah-0630",
+              "votes": [
+                "Liam Carter",
+                "Noah Bennett",
+                "Omar Hassan"
+              ]
+            },
+            {
+              "id": "opt-tah-2",
+              "label": "9:00 AM Alpine Direct",
+              "sublabel": "Bus SB-306 · Easier morning with kids",
+              "linkedDepartureId": "tah-0900",
+              "votes": [
+                "Sarah Miller",
+                "Elena Gomez",
+                "Grace Lin"
+              ]
+            }
+          ]
+        }
+      ],
+      "packingItems": [
+        {
+          "id": "pk-tah-1",
+          "label": "Boot Bags & Helmets",
+          "category": "gear",
+          "quantity": 10,
+          "assigneePassengerId": "p-tah-1",
+          "assigneeName": "Liam Carter",
+          "packed": true,
+          "notes": "Load labels provided at pickup"
+        },
+        {
+          "id": "pk-tah-2",
+          "label": "First-Aid & Hand Warmers",
+          "category": "safety",
+          "quantity": 2,
+          "assigneePassengerId": "p-tah-2",
+          "assigneeName": "Elena Gomez",
+          "packed": true
+        },
+        {
+          "id": "pk-tah-3",
+          "label": "Cabin Coffee & Breakfast Oats",
+          "category": "food",
+          "quantity": 1,
+          "assigneePassengerId": "p-tah-8",
+          "assigneeName": "Omar Hassan",
+          "packed": false
+        },
+        {
+          "id": "pk-tah-4",
+          "label": "Extra Phone Power Banks",
+          "category": "essentials",
+          "quantity": 3,
+          "assigneePassengerId": null,
+          "assigneeName": null,
+          "packed": false
+        }
+      ],
+      "sharedExpenses": [
+        {
+          "id": "exp-tah-1",
+          "title": "Truckee A-Frame Cabin Rental",
+          "category": "lodging",
+          "paidByPassengerId": "p-tah-1",
+          "amountUsd": 1200,
+          "splitPassengerIds": [
+            "p-tah-1",
+            "p-tah-2",
+            "p-tah-6",
+            "p-tah-7",
+            "p-tah-8",
+            "p-tah-9"
+          ],
+          "date": "2026-12-24",
+          "notes": "2-night weekend stay"
+        },
+        {
+          "id": "exp-tah-2",
+          "title": "Group Lift Ticket Bundle",
+          "category": "tickets",
+          "paidByPassengerId": "p-tah-8",
+          "amountUsd": 450,
+          "splitPassengerIds": [
+            "p-tah-1",
+            "p-tah-2",
+            "p-tah-8"
+          ],
+          "date": "2026-12-29"
+        }
+      ],
+      "reminders": [
+        {
+          "id": "rem-tah-1",
+          "sentAt": "2026-12-30T19:14:04.771Z",
+          "recipientPassengerIds": [
+            "p-tah-3"
+          ],
+          "recipientNames": [
+            "Sarah Miller"
+          ],
+          "channel": "email",
+          "subject": "Tahoe trip payment & seating check-in",
+          "message": "Hi Sarah, just checking in on your overdue balance and reminding you we can seat you with Leo and Nora near the front."
+        }
+      ],
+      "tripDayStatus": {
+        "phase": "upcoming",
+        "currentStopId": "sf-civic",
+        "delayMinutes": 0,
+        "driverName": "Dana Brooks",
+        "driverPhone": "(415) 555-0151",
+        "coachPlate": "8SQB306",
+        "lastUpdatedAt": "2026-12-31T05:14:04.771Z",
+        "alerts": [
+          {
+            "id": "al-tah-1",
+            "message": "Ski bags and snowboard sleeves go underfloor first. Arrive 20 minutes early at Civic Center Plaza.",
+            "stopId": "sf-civic",
+            "author": "Liam Carter",
+            "createdAt": "2026-12-31T05:14:04.771Z"
+          }
+        ]
+      }
+    }
+  ]
+}

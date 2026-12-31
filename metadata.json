@@ -1,0 +1,6 @@
+{
+  "name": "SquadBus — Group Bus Reservation & Trip Planner",
+  "description": "Collaborative group bus booking, interactive seat selection, split-pay ledger, digital boarding passes, and AI trip assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
